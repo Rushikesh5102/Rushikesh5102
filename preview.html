@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rushikesh5102 — GitHub Profile Preview</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #38bdf8;
+    }
+    body.light {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --accent: #0284c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      transition: background 0.25s, color 0.25s;
+    }
+    .toolbar {
+      max-width: 920px;
+      margin: 0 auto 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    button {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button:hover { border-color: var(--accent); }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    img { max-width: 100%; height: auto; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 24px 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      padding: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .card h3 { margin: 0 0 8px; }
+    .card p { margin: 0 0 10px; font-size: 14px; color: var(--muted); line-height: 1.5; }
+    code {
+      background: rgba(110, 118, 129, 0.2);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 12px;
+      margin-right: 4px;
+    }
+    .center { text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>Local Preview · <strong>Rushikesh5102/Rushikesh5102</strong></span>
+    <button onclick="toggleTheme()">Toggle Dark / Light Mode</button>
+  </div>
+  <div class="container">
+    <div class="center">
+      <img id="hero" src="./assets/header-dark.svg" alt="Hero Banner" width="100%" />
+      <p style="margin-top:14px;">
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+real-time+3D+web+experiences+%26+full-stack+platforms;Designing+AI+agents%2C+RAG+pipelines+%26+autonomous+workflows;Shipping+indie+games+across+Web%2C+Windows+%26+Android+(Godot+4)" alt="Typing SVG" />
+      </p>
+    </div>
+
+    <hr />
+    <h2>🏆 Featured Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>👕 BeyondTee</h3>
+        <p>Next-gen 3D custom apparel platform with React Three Fiber customizer, admin analytics, Docker &amp; Stripe.</p>
+        <code>Next.js</code><code>NestJS</code><code>Three.js</code><code>Prisma</code>
+      </div>
+      <div class="card">
+        <h3>🏛️ GovAssist</h3>
+        <p>AI-powered Indian government scheme platform with RAG chat, multilingual discovery, OCR &amp; Whisper voice input.</p>
+        <code>React</code><code>FastAPI</code><code>Gemini</code><code>RAG</code>
+      </div>
+      <div class="card">
+        <h3>🏍️ Ramgarh Escape</h3>
+        <p>2D retro frontier runner game in Godot 4.7 (Web, Windows &amp; Android APK) with 107/107 automated tests passed.</p>
+        <code>Godot 4</code><code>GDScript</code><code>Web</code><code>Android</code>
+      </div>
+      <div class="card">
+        <h3>🍽️ Hotel Sunny Point</h3>
+        <p>Production hospitality platform with dual luxury themes, tri-lingual UI (EN | मराठी | हिन्दी) &amp; Supabase.</p>
+        <code>Next.js 15</code><code>React 19</code><code>Tailwind</code><code>Supabase</code>
+      </div>
+      <div class="card">
+        <h3>🧠 HṚṢĪKEŚA (हृषीकेश)</h3>
+        <p>Sovereign Personal AI Operating System &amp; Autonomous Workforce with CI automation and local-first architecture.</p>
+        <code>TypeScript</code><code>AI Agents</code><code>CI/CD</code>
+      </div>
+      <div class="card">
+        <h3>⚡ SAHIKARA</h3>
+        <p>Autonomous DEX arbitrage &amp; quantitative market intelligence engine targeting EVM networks with strict guardrails.</p>
+        <code>TypeScript</code><code>EVM</code><code>Polygon</code><code>DeFi</code>
+      </div>
+    </div>
+
+    <hr />
+    <div class="center">
+      <img src="./assets/footer-wave.svg" alt="Footer Wave" width="100%" />
+      <p style="font-size:12px; color:var(--muted);">Note: Live stats cards and the Contribution Snake render after pushing to GitHub and running the workflow.</p>
+    </div>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      const isLight = document.body.classList.toggle('light');
+      document.getElementById('hero').src = isLight ? './assets/header-light.svg' : './assets/header-dark.svg';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<svg width="1200" height="100" viewBox="0 0 1200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wave-grad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="wave-grad-2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wave-grad)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,45 C300,90 450,10 600,50 C750,90 950,15 1200,48 L1200,100 L0,100 Z;
+              M0,55 C250,15 480,85 650,40 C820,5 980,80 1200,52 L1200,100 L0,100 Z;
+              M0,45 C300,90 450,10 600,50 C750,90 950,15 1200,48 L1200,100 L0,100 Z"/>
+  </path>
+  <path fill="url(#wave-grad-2)">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0,62 C240,25 460,92 700,55 C900,25 1060,82 1200,60 L1200,100 L0,100 Z;
+              M0,52 C280,88 520,22 760,62 C960,90 1080,30 1200,50 L1200,100 L0,100 Z;
+              M0,62 C240,25 460,92 700,55 C900,25 1060,82 1200,60 L1200,100 L0,100 Z"/>
+  </path>
+  <text x="600" y="84" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="500" letter-spacing="0.4">
+    Build boldly · Ship cleanly · Always learning
+  </text>
+</svg>
