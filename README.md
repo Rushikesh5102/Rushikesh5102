@@ -79,8 +79,7 @@ I'm **Rushikesh Pattiwar**, a software engineer and builder based in **Pune, Ind
       <h3>🏛️ GovAssist</h3>
       <p><b>AI-powered Indian government scheme platform</b> with a RAG chat assistant, multilingual discovery, OCR document eligibility checks, and Whisper voice input.</p>
       <p><code>React</code> <code>Vite</code> <code>FastAPI</code> <code>Gemini API</code> <code>RAG</code> <code>OCR</code></p>
-      <a href="https://rushikesh5102.github.io/GovAssist/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="GovAssist Live Demo" /></a>
-      <a href="https://github.com/Rushikesh5102/GovAssist"><img src="https://img.shields.io/badge/Source_Code-1E293B?style=flat-square&logo=github&logoColor=white" alt="GovAssist Source" /></a>
+      <a href="https://github.com/Rushikesh5102/GovAssist"><img src="https://img.shields.io/badge/Explore_Repo-10B981?style=flat-square&logo=github&logoColor=white" alt="GovAssist Source" /></a>
     </td>
   </tr>
   <tr>
@@ -165,10 +164,6 @@ I'm **Rushikesh Pattiwar**, a software engineer and builder based in **Pune, Ind
 
 <p>
   <img src="https://streak-stats.demolab.com?user=Rushikesh5102&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" />
-</p>
-
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rushikesh5102&theme=tokyo-night&bg_color=0B1120&color=38BDF8&line=818CF8&point=E2E8F0&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 </p>
 
 </div>
