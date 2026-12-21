@@ -53,7 +53,7 @@
 
 ## 👨‍💻 About Me
 
-I'm **Rushikesh Pattiwar**, a B.Tech engineer at **ADYPU, Pune** focused on shipping interactive, high-craft software across **3D Web**, **AI Systems**, **Full-Stack Platforms**, and **Indie Games**.
+I'm [**Rushikesh Pattiwar**](https://rushikesh5102.github.io/), a B.Tech engineer at **ADYPU, Pune** focused on shipping interactive, high-craft software across **3D Web**, **AI Systems**, **Full-Stack Platforms**, and **Indie Games**.
 
 - 🚀 **Currently building:** [**HṚṢĪKEŚA**](https://github.com/Rushikesh5102/HRSIKESA-) (sovereign personal AI OS) & [**SAHIKARA**](https://github.com/Rushikesh5102/Sahikara) (deterministic DEX arbitrage engine)
 - 🌐 **Live client & studio builds:** [**Hotel Sunny Point**](https://hotel-sunny-point.vercel.app), [**Team Avinya Racing**](https://teamavinyaracing.com/), and [**US Architects**](https://usarchitects.in)
@@ -191,5 +191,5 @@ I'm **Rushikesh Pattiwar**, a B.Tech engineer at **ADYPU, Pune** focused on ship
 <div align="center">
   <img src="./assets/footer-wave.svg" width="100%" alt="Animated Wave Footer" />
   <br/>
-  <sub><b>Star a repo if something caught your eye — or <a href="mailto:pattiwarrushikesh5102@gmail.com">send an email</a> / <a href="https://www.linkedin.com/in/rushikeshpattiwar">connect on LinkedIn</a> to build something together!</b> ⭐</sub>
+  <sub><b>Explore the full <a href="https://rushikesh5102.github.io/">portfolio</a>, star a repo, or <a href="mailto:pattiwarrushikesh5102@gmail.com">send an email</a> / <a href="https://www.linkedin.com/in/rushikeshpattiwar">connect on LinkedIn</a> to build something together!</b> ⭐</sub>
 </div>
