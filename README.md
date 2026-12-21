@@ -27,7 +27,10 @@
   <a href="https://komarev.com/ghpvc/?username=Rushikesh5102">
     <img src="https://komarev.com/ghpvc/?username=Rushikesh5102&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile Views" />
   </a>
-  <a href="mailto:Rushikeshpattiwar10@gmail.com">
+  <a href="https://www.linkedin.com/in/rushikeshpattiwar">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1120" alt="LinkedIn — Rushikesh Pattiwar" />
+  </a>
+  <a href="mailto:pattiwarrushikesh5102@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1120" alt="Email Rushikesh" />
   </a>
 </p>
@@ -47,7 +50,7 @@
 
 ## 👨‍💻 About Me
 
-I'm **Rushikesh Pattiwar**, a software engineer and builder based in **Pune, India** focused on shipping interactive, high-craft software across **3D Web**, **AI Systems**, **Full-Stack Platforms**, and **Indie Games**.
+I'm **Rushikesh Pattiwar**, a B.Tech engineer at **ADYPU, Pune** focused on shipping interactive, high-craft software across **3D Web**, **AI Systems**, **Full-Stack Platforms**, and **Indie Games**.
 
 - 🚀 **Currently building:** [**HṚṢĪKEŚA**](https://github.com/Rushikesh5102/HRSIKESA-) (sovereign personal AI OS) & [**SAHIKARA**](https://github.com/Rushikesh5102/Sahikara) (deterministic DEX arbitrage engine)
 - 🌐 **Live client & studio builds:** [**Hotel Sunny Point**](https://hotel-sunny-point.vercel.app), [**Team Avinya Racing**](https://teamavinyaracing.com/), and [**US Architects**](https://usarchitects.in)
@@ -185,5 +188,5 @@ I'm **Rushikesh Pattiwar**, a software engineer and builder based in **Pune, Ind
 <div align="center">
   <img src="./assets/footer-wave.svg" width="100%" alt="Animated Wave Footer" />
   <br/>
-  <sub><b>Star a repo if something caught your eye — or <a href="mailto:Rushikeshpattiwar10@gmail.com">send an email</a> to build something together!</b> ⭐</sub>
+  <sub><b>Star a repo if something caught your eye — or <a href="mailto:pattiwarrushikesh5102@gmail.com">send an email</a> / <a href="https://www.linkedin.com/in/rushikeshpattiwar">connect on LinkedIn</a> to build something together!</b> ⭐</sub>
 </div>
