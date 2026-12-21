@@ -18,8 +18,11 @@
 
 <!-- Verified Quick Action & Connect Buttons (every link is live) -->
 <p align="center">
+  <a href="https://rushikesh5102.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Website-0EA5E9?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=0B1120" alt="Live Portfolio Website" />
+  </a>
   <a href="https://github.com/Rushikesh5102?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_Projects-13_Repos-0EA5E9?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1120" alt="Explore Projects" />
+    <img src="https://img.shields.io/badge/Explore_Projects-14_Repos-0284C7?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1120" alt="Explore Projects" />
   </a>
   <a href="https://github.com/Rushikesh5102?tab=followers">
     <img src="https://img.shields.io/github/followers/Rushikesh5102?label=Followers&style=for-the-badge&color=6366F1&labelColor=0B1120&logo=github" alt="GitHub Followers" />
