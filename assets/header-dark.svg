@@ -1,124 +1,204 @@
-<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1280" height="400" viewBox="0 0 1280 400" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="50%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#111827"/>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="45%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
-    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 110) rotate(25) scale(420 220)">
-      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.28"/>
+    <radialGradient id="nebula-a" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 120) rotate(22) scale(520 290)">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-violet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 160) rotate(-18) scale(400 230)">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+    <radialGradient id="nebula-b" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 210) rotate(-20) scale(480 280)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.1"/>
       <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accent-line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+    <radialGradient id="nebula-c" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(640 380) rotate(0) scale(420 140)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#38BDF8"/>
+      <stop offset="22%" stop-color="#38BDF8"/>
       <stop offset="50%" stop-color="#818CF8"/>
-      <stop offset="75%" stop-color="#C084FC"/>
+      <stop offset="78%" stop-color="#C084FC"/>
       <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="title-grad" x1="120" y1="80" x2="900" y2="180" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="55%" stop-color="#E0F2FE"/>
+    <linearGradient id="name-grad" x1="72" y1="120" x2="820" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#E0F2FE"/>
       <stop offset="100%" stop-color="#C4B5FD"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#94A3B8" stroke-opacity="0.055" stroke-width="1"/>
     </pattern>
-    <clipPath id="rounded">
-      <rect width="1200" height="280" rx="18"/>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#38BDF8" fill-opacity="0.18"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect width="1280" height="400" rx="22"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#rounded)">
-    <!-- Base & Atmosphere -->
-    <rect width="1200" height="280" fill="url(#bg-dark)"/>
-    <rect width="1200" height="280" fill="url(#grid)"/>
-    <rect width="1200" height="280" fill="url(#glow-cyan)">
-      <animate attributeName="opacity" values="0.7;1;0.7" dur="7s" repeatCount="indefinite"/>
+  <g clip-path="url(#card-clip)">
+    <!-- Background Layers -->
+    <rect width="1280" height="400" fill="url(#bg-dark)"/>
+    <rect width="1280" height="400" fill="url(#grid)"/>
+    <rect width="1280" height="400" fill="url(#dots)" opacity="0.5"/>
+    <rect width="1280" height="400" fill="url(#nebula-a)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="7s" repeatCount="indefinite"/>
     </rect>
-    <rect width="1200" height="280" fill="url(#glow-violet)">
-      <animate attributeName="opacity" values="0.8;0.5;0.8" dur="8s" repeatCount="indefinite"/>
+    <rect width="1280" height="400" fill="url(#nebula-b)">
+      <animate attributeName="opacity" values="0.95;0.6;0.95" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="1280" height="400" fill="url(#nebula-c)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="6s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Subtle orbital rings on the right -->
-    <g transform="translate(1010, 140)" opacity="0.55">
-      <circle r="110" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1" fill="none"/>
-      <circle r="78" stroke="#818CF8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 6" fill="none">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+    <!-- Diagonal animated scan beam -->
+    <rect x="-260" y="0" width="220" height="400" fill="url(#sweep)" transform="skewX(-18)">
+      <animate attributeName="x" values="-300;1550" dur="9s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Subtle Circuit Traces -->
+    <g stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1.2" fill="none">
+      <path d="M0 320 H220 L256 284 H420"/>
+      <path d="M0 340 H190 L226 304 H360"/>
+      <path d="M840 70 H1020 L1056 106 H1280"/>
+      <path d="M900 340 H1080 L1116 304 H1280"/>
+    </g>
+    <!-- Traveling signal pulses along circuit traces -->
+    <circle r="3" fill="#38BDF8">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M0 320 H220 L256 284 H420"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.8" fill="#A78BFA">
+      <animateMotion dur="6s" repeatCount="indefinite" path="M840 70 H1020 L1056 106 H1280"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Right-side Interactive Orbital Command Core -->
+    <g transform="translate(1055, 200)">
+      <circle r="158" stroke="#38BDF8" stroke-opacity="0.1" stroke-width="1" fill="none"/>
+      <circle r="130" stroke="#818CF8" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="10 8" fill="none">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="42s" repeatCount="indefinite"/>
       </circle>
-      <circle r="48" stroke="#C084FC" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 5" fill="none">
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="22s" repeatCount="indefinite"/>
+      <circle r="98" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.3" stroke-dasharray="4 7" fill="none">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="28s" repeatCount="indefinite"/>
       </circle>
-      <!-- Orbiting dots -->
+      <circle r="66" stroke="#C084FC" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="18 10" fill="none">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Outer HUD ticks -->
+      <line x1="-166" y1="0" x2="-148" y2="0" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <line x1="148" y1="0" x2="166" y2="0" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <line x1="0" y1="-166" x2="0" y2="-148" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <line x1="0" y1="148" x2="0" y2="166" stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.5"/>
+
+      <!-- Orbiting Nodes -->
       <g>
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
-        <circle cx="110" cy="0" r="3.5" fill="#38BDF8"/>
+        <circle cx="130" cy="0" r="4.5" fill="#38BDF8"/>
+        <circle cx="130" cy="0" r="10" fill="#38BDF8" fill-opacity="0.2"/>
       </g>
       <g>
-        <animateTransform attributeName="transform" type="rotate" from="120" to="480" dur="18s" repeatCount="indefinite"/>
-        <circle cx="78" cy="0" r="3" fill="#A78BFA"/>
+        <animateTransform attributeName="transform" type="rotate" from="120" to="480" dur="19s" repeatCount="indefinite"/>
+        <circle cx="98" cy="0" r="4" fill="#A78BFA"/>
+        <circle cx="98" cy="0" r="9" fill="#A78BFA" fill-opacity="0.2"/>
       </g>
-      <circle r="5" fill="#E0F2FE">
-        <animate attributeName="r" values="4;6;4" dur="3s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
-      </circle>
-      <text x="0" y="5" text-anchor="middle" fill="#38BDF8" fill-opacity="0.85" font-family="'Segoe UI', system-ui, monospace" font-size="11" font-weight="600" letter-spacing="2" dy="26">RP // 5102</text>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="240" to="600" dur="11s" repeatCount="indefinite"/>
+        <circle cx="66" cy="0" r="3.5" fill="#34D399"/>
+      </g>
+
+      <!-- Core Emblem -->
+      <circle r="38" fill="#0B1120" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
+      <text x="0" y="-2" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="1.5">RP</text>
+      <text x="0" y="15" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="2">5102</text>
+
+      <!-- Floating Node Labels -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">
+        <rect x="-175" y="-118" width="68" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
+        <text x="-141" y="-103" text-anchor="middle" fill="#7DD3FC">3D WEB</text>
+
+        <rect x="96" y="-114" width="66" height="22" rx="6" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.35"/>
+        <text x="129" y="-99" text-anchor="middle" fill="#DDD6FE">AI / RAG</text>
+
+        <rect x="-166" y="102" width="76" height="22" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.35"/>
+        <text x="-128" y="117" text-anchor="middle" fill="#6EE7B7">GODOT 4</text>
+
+        <rect x="94" y="96" width="64" height="22" rx="6" fill="#0F172A" stroke="#FBBF24" stroke-opacity="0.35"/>
+        <text x="126" y="111" text-anchor="middle" fill="#FDE68A">WEB3</text>
+      </g>
     </g>
 
-    <!-- Floating ambient particles -->
-    <circle cx="140" cy="52" r="2" fill="#38BDF8" opacity="0.6">
-      <animate attributeName="cy" values="52;40;52" dur="5s" repeatCount="indefinite"/>
+    <!-- Floating micro stars -->
+    <circle cx="96" cy="64" r="1.8" fill="#7DD3FC" opacity="0.7">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="760" cy="68" r="2" fill="#A78BFA" opacity="0.55">
-      <animate attributeName="cy" values="68;82;68" dur="6s" repeatCount="indefinite"/>
+    <circle cx="620" cy="52" r="2" fill="#C4B5FD" opacity="0.6">
+      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="4.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="640" cy="220" r="1.8" fill="#38BDF8" opacity="0.5">
-      <animate attributeName="cy" values="220;206;220" dur="7s" repeatCount="indefinite"/>
+    <circle cx="780" cy="116" r="1.6" fill="#38BDF8" opacity="0.65">
+      <animate attributeName="cy" values="116;104;116" dur="5.5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="835" cy="215" r="2.2" fill="#C084FC" opacity="0.45">
-      <animate attributeName="cy" values="215;200;215" dur="5.5s" repeatCount="indefinite"/>
+    <circle cx="540" cy="336" r="2" fill="#34D399" opacity="0.55">
+      <animate attributeName="cy" values="336;322;336" dur="6s" repeatCount="indefinite"/>
     </circle>
 
-    <!-- Status Pill -->
-    <g transform="translate(68, 54)">
-      <rect width="232" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.35"/>
-      <circle cx="16" cy="14" r="4" fill="#22C55E">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    <!-- Top Status Row -->
+    <g transform="translate(72, 54)">
+      <rect width="248" height="30" rx="15" fill="#0F172A" fill-opacity="0.88" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <circle cx="17" cy="15" r="4.5" fill="#22C55E">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
       </circle>
-      <text x="29" y="18" fill="#BAE6FD" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">AVAILABLE FOR COLLABORATION</text>
+      <text x="31" y="19" fill="#BAE6FD" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9">OPEN TO WORK &amp; COLLAB</text>
+
+      <rect x="262" y="0" width="128" height="30" rx="15" fill="#0F172A" fill-opacity="0.72" stroke="#818CF8" stroke-opacity="0.32"/>
+      <text x="326" y="19" text-anchor="middle" fill="#C7D2FE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">PUNE, INDIA</text>
     </g>
 
-    <!-- Main Heading -->
-    <text x="68" y="146" fill="url(#title-grad)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">
+    <!-- Eyebrow Handle -->
+    <text x="74" y="128" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="2.2">@RUSHIKESH5102  //  SYSTEM ARCHITECT</text>
+
+    <!-- Big Hero Name -->
+    <text x="70" y="200" fill="url(#name-grad)" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="70" font-weight="800" letter-spacing="-2">
       Rushikesh Pattiwar
     </text>
 
-    <!-- Subtitle -->
-    <text x="70" y="186" fill="#94A3B8" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="500">
-      Full-Stack &amp; 3D Web Engineer  ·  AI Systems  ·  Game Developer
+    <!-- Value Proposition -->
+    <text x="74" y="242" fill="#CBD5E1" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="500">
+      Building immersive 3D web apps, AI agents &amp; cross-platform games
     </text>
 
-    <!-- Tagline Pills -->
-    <g transform="translate(68, 212)" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600">
-      <rect x="0" y="0" width="118" height="28" rx="8" fill="#0EA5E9" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.35"/>
-      <text x="59" y="18" text-anchor="middle" fill="#7DD3FC">Next.js · R3F</text>
+    <!-- Bottom Mini Metric Strip -->
+    <g transform="translate(72, 294)" font-family="'Segoe UI', system-ui, sans-serif">
+      <rect x="0" y="0" width="166" height="54" rx="12" fill="#0F172A" fill-opacity="0.82" stroke="#38BDF8" stroke-opacity="0.28"/>
+      <text x="18" y="25" fill="#F8FAFC" font-size="20" font-weight="800">13+</text>
+      <text x="18" y="42" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="0.5">PUBLIC REPOS</text>
 
-      <rect x="130" y="0" width="116" height="28" rx="8" fill="#8B5CF6" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.35"/>
-      <text x="188" y="18" text-anchor="middle" fill="#DDD6FE">RAG · FastAPI</text>
+      <rect x="182" y="0" width="166" height="54" rx="12" fill="#0F172A" fill-opacity="0.82" stroke="#818CF8" stroke-opacity="0.28"/>
+      <text x="200" y="25" fill="#F8FAFC" font-size="20" font-weight="800">8+</text>
+      <text x="200" y="42" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="0.5">LIVE PRODUCTS</text>
 
-      <rect x="258" y="0" width="106" height="28" rx="8" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.35"/>
-      <text x="311" y="18" text-anchor="middle" fill="#6EE7B7">Godot 4</text>
+      <rect x="364" y="0" width="166" height="54" rx="12" fill="#0F172A" fill-opacity="0.82" stroke="#34D399" stroke-opacity="0.28"/>
+      <text x="382" y="25" fill="#F8FAFC" font-size="20" font-weight="800">107/107</text>
+      <text x="382" y="42" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="0.5">GAME TESTS PASS</text>
 
-      <rect x="376" y="0" width="118" height="28" rx="8" fill="#F59E0B" fill-opacity="0.14" stroke="#FBBF24" stroke-opacity="0.35"/>
-      <text x="435" y="18" text-anchor="middle" fill="#FDE68A">Pune, India</text>
+      <rect x="546" y="0" width="184" height="54" rx="12" fill="#0F172A" fill-opacity="0.82" stroke="#F59E0B" stroke-opacity="0.28"/>
+      <text x="564" y="25" fill="#F8FAFC" font-size="20" font-weight="800">4 Pillars</text>
+      <text x="564" y="42" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="0.5">WEB · AI · 3D · GAME</text>
     </g>
 
-    <!-- Top & Bottom Accent Bars -->
-    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line)"/>
-    <rect x="0" y="277" width="1200" height="3" fill="url(#accent-line)"/>
+    <!-- Edge Accent Lines -->
+    <rect x="0" y="0" width="1280" height="4" fill="url(#accent-bar)"/>
+    <rect x="0" y="396" width="1280" height="4" fill="url(#accent-bar)"/>
   </g>
 </svg>
